@@ -1,0 +1,27 @@
+[
+  {
+    "label": "English conversation",
+    "prompt": "Hello! What can you help a shop manager with? Answer briefly in English.",
+    "answer": "Hello! As Sam's AI assistant, I can help you manage your store by providing business facts, performing calculations, analyzing sales data, and generating model predictions (estimates) based on your dataset. Let me know what information you need!",
+    "tools": [],
+    "conversation_id": 8
+  },
+  {
+    "label": "Synthetic revenue analysis",
+    "prompt": "What was total net revenue in the synthetic demo from 1 December to 7 December 2026? Use the available tool and answer briefly in English.",
+    "answer": "From 1 December to 7 December 2026, the total net revenue was **22,239,700 VND**.",
+    "tools": [
+      "get_total_revenue"
+    ],
+    "conversation_id": 9
+  },
+  {
+    "label": "Synthetic seven-day forecast",
+    "prompt": "What is the seven-day revenue forecast from the trained model? Use the available tool with seven days, and answer briefly in English.",
+    "answer": "Here is the 7-day revenue forecast from the trained model for the period of December 8, 2026, to December 14, 2026:\n\n* **Total Estimated Revenue:** 18,926,008 VND\n* **Daily Average:** 2,703,715.43 VND\n\n*Note: These figures are model estimates and subject to change based on actual business conditions.*",
+    "tools": [
+      "predict_future_sales"
+    ],
+    "conversation_id": 10
+  }
+]
